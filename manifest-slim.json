@@ -5335,6 +5335,41 @@
     "excluded": false
   },
   {
+    "id": "Kirsch2020",
+    "name": "Kirsch et al. 2020: JNK/p38 ATF2 Phosphoswitch",
+    "description": "Rule-based model of combinatorial phosphorylation of the ATF2 transcription factor phosphoswitch (Thr69, Thr71, and F-site) by JNK and p38 MAPKs.",
+    "tags": [
+      "mapk",
+      "jnk",
+      "p38",
+      "atf2",
+      "phosphoswitch",
+      "transcription",
+      "signaling",
+      "2020",
+      "kirsch",
+      "remenyi"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [
+      "published-models"
+    ],
+    "collectionId": null,
+    "bng2_compatible": true,
+    "nfsim_compatible": false,
+    "excluded": false
+  },
+  {
     "id": "Kocieniewski_published_2012",
     "name": "Kocieniewski et al. 2012: MAPK Signaling on Scaffolds",
     "description": "Actin dynamics",
@@ -5362,6 +5397,45 @@
     "collectionId": null,
     "bng2_compatible": false,
     "nfsim_compatible": true,
+    "excluded": false
+  },
+  {
+    "id": "Kocieniewski2026",
+    "name": "Kocieniewski & Lipniacki 2026: MAPK/ERK System Regulation",
+    "description": "Rule-based model of the MAPK/ERK signaling network encompassing RAF isoforms (BRAF, CRAF, ARAF), MEK1/MEK2, 14-3-3 proteins, and feedback regulation.",
+    "tags": [
+      "mapk",
+      "erk",
+      "raf",
+      "braf",
+      "craf",
+      "araf",
+      "mek",
+      "14-3-3",
+      "signaling",
+      "oscillations",
+      "2026",
+      "kocieniewski",
+      "lipniacki"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [
+      "cancer",
+      "published-models"
+    ],
+    "collectionId": null,
+    "bng2_compatible": true,
+    "nfsim_compatible": false,
     "excluded": false
   },
   {
@@ -12396,6 +12470,41 @@
       ]
     },
     "gallery": [],
+    "collectionId": null,
+    "bng2_compatible": true,
+    "nfsim_compatible": false,
+    "excluded": false
+  },
+  {
+    "id": "Salzer2020",
+    "name": "Salzer et al. 2020: AvidCAR Combinatorial Antigen Recognition",
+    "description": "Rule-based model comparing monovalent and bivalent/dimeric AvidCAR chimeric antigen receptor binding, avidity, and phosphorylation for combinatorial antigen recognition.",
+    "tags": [
+      "car-t",
+      "avidcar",
+      "immunology",
+      "receptor",
+      "avidity",
+      "synthetic-biology",
+      "2020",
+      "salzer",
+      "lehner"
+    ],
+    "category": "immunology",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [
+      "immunology",
+      "published-models"
+    ],
     "collectionId": null,
     "bng2_compatible": true,
     "nfsim_compatible": false,

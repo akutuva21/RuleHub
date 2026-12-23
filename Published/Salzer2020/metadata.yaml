@@ -1,0 +1,38 @@
+id: Salzer2020
+name: "Salzer et al. 2020: AvidCAR Combinatorial Antigen Recognition"
+description: "Rule-based model comparing monovalent and bivalent/dimeric AvidCAR chimeric antigen receptor binding, avidity, and phosphorylation for combinatorial antigen recognition."
+authors:
+  - name: "Benjamin Salzer"
+  - name: "Christina M. Schueller"
+  - name: "Michael W. Traxlmayr"
+  - name: "Manfred Lehner"
+citation:
+  doi: "10.1038/s41467-020-17970-3"
+  pmid: "32820173"
+  year: 2020
+  journal: "Nature Communications"
+  reference: "Salzer B, Schueller CM, Zajc CU, Peters T, Schoeber MA, Kovacic B, Buri MC, Lobner E, Dushek O, Huppa JB, Obinger C, Putz EM, Holter W, Traxlmayr MW, Lehner M. Engineering AvidCARs for combinatorial antigen recognition and reversible control of CAR function. Nature Communications 11, 4166 (2020)."
+date:
+  created: "2026-12-23"
+  modified: "2026-12-23"
+  published: "2020-08-20"
+tags: ["car-t", "avidcar", "immunology", "receptor", "avidity", "synthetic-biology", "2020", "salzer", "lehner"]
+category: "immunology"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1038/s41467-020-17970-3"
+  source_path: "Supplementary Data 4 (41467_2020_17970_MOESM5_ESM.zip)"
+  license: "CC-BY-4.0"
+playground:
+  visible: true
+  gallery_categories: ["immunology", "published-models"]
+  featured: false
+  difficulty: "intermediate"

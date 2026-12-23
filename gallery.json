@@ -336,6 +336,13 @@
     "Kiefhaber_emodel": [
       "test-models"
     ],
+    "Kirsch2020": [
+      "published-models"
+    ],
+    "Kocieniewski2026": [
+      "cancer",
+      "published-models"
+    ],
     "Kocieniewski_published_2012": [
       "published-models"
     ],
@@ -755,6 +762,10 @@
     ],
     "SIR": [
       "native-tutorials"
+    ],
+    "Salzer2020": [
+      "immunology",
+      "published-models"
     ],
     "Scaff-22_ground": [
       "published-models"

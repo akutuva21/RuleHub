@@ -1,0 +1,38 @@
+id: Kirsch2020
+name: "Kirsch et al. 2020: JNK/p38 ATF2 Phosphoswitch"
+description: "Rule-based model of combinatorial phosphorylation of the ATF2 transcription factor phosphoswitch (Thr69, Thr71, and F-site) by JNK and p38 MAPKs."
+authors:
+  - name: "Klára Kirsch"
+  - name: "András Zeke"
+  - name: "Orsolya Tőke"
+  - name: "Attila Reményi"
+citation:
+  doi: "10.1038/s41467-020-19582-3"
+  pmid: "33188182"
+  year: 2020
+  journal: "Nature Communications"
+  reference: "Kirsch K, Zeke A, Tőke O, Sok P, Sethi A, Sebő A, Kumar GS, Egri P, Póti ÁL, Gooley P, Peti W, Bento I, Alexa A, Reményi A. Co-regulation of the transcription controlling ATF2 phosphoswitch by JNK and p38. Nature Communications 11, 5769 (2020)."
+date:
+  created: "2026-12-23"
+  modified: "2026-12-23"
+  published: "2020-11-13"
+tags: ["mapk", "jnk", "p38", "atf2", "phosphoswitch", "transcription", "signaling", "2020", "kirsch", "remenyi"]
+category: "signaling"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1038/s41467-020-19582-3"
+  source_path: "Supplementary Data 1 (41467_2020_19582_MOESM4_ESM.zip)"
+  license: "CC-BY-4.0"
+playground:
+  visible: true
+  gallery_categories: ["published-models"]
+  featured: false
+  difficulty: "intermediate"
