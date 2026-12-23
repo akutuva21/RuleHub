@@ -1,0 +1,36 @@
+id: Kocieniewski2026
+name: "Kocieniewski & Lipniacki 2026: MAPK/ERK System Regulation"
+description: "Rule-based model of the MAPK/ERK signaling network encompassing RAF isoforms (BRAF, CRAF, ARAF), MEK1/MEK2, 14-3-3 proteins, and feedback regulation."
+authors:
+  - name: "Paweł Kocieniewski"
+  - name: "Tomasz Lipniacki"
+citation:
+  doi: "10.1038/s41598-026-44353-3"
+  pmid: "41865127"
+  year: 2026
+  journal: "Scientific Reports"
+  reference: "Kocieniewski P, Lipniacki T. A computational rule-based model of MAPK/ERK system regulation. Scientific Reports 16, 14437 (2026)."
+date:
+  created: "2026-12-23"
+  modified: "2026-12-23"
+  published: "2026-03-21"
+tags: ["mapk", "erk", "raf", "braf", "craf", "araf", "mek", "14-3-3", "signaling", "oscillations", "2026", "kocieniewski", "lipniacki"]
+category: "signaling"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1038/s41598-026-44353-3"
+  source_path: "Supplementary Code S1 (41598_2026_44353_MOESM1_ESM.zip)"
+  license: "CC-BY-4.0"
+playground:
+  visible: true
+  gallery_categories: ["cancer", "published-models"]
+  featured: false
+  difficulty: "advanced"
