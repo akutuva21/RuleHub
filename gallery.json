@@ -194,6 +194,10 @@
     "CaOscillate_Sat": [
       "test-models"
     ],
+    "Chattaraj2023": [
+      "physics",
+      "published-models"
+    ],
     "Chattaraj_nephrin_2021": [
       "neuroscience",
       "published-models"
@@ -336,6 +340,10 @@
     "Kiefhaber_emodel": [
       "test-models"
     ],
+    "Kochanczyk2017": [
+      "cancer",
+      "published-models"
+    ],
     "Kocieniewski_published_2012": [
       "published-models"
     ],
@@ -374,6 +382,9 @@
     ],
     "Lang_CellCycle_2024": [
       "cell-cycle",
+      "published-models"
+    ],
+    "Larkin2025": [
       "published-models"
     ],
     "Lee_Wnt_2003": [

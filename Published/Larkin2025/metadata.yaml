@@ -1,0 +1,39 @@
+id: Larkin2025
+name: "Larkin et al. 2025: Eastern Equine Encephalitis Virus Replication"
+description: "Mechanistic kinetic model of Eastern equine encephalitis virus (EEEV) intracellular replication in a susceptible host cell, spanning viral attachment, entry, uncoating, translation, spherule RNA replication, assembly, and virion/VLP export."
+authors:
+  - name: "Caroline I. Larkin"
+  - name: "Matthew D. Dunn"
+  - name: "Jason E. Shoemaker"
+  - name: "William B. Klimstra"
+  - name: "James R. Faeder"
+citation:
+  doi: "10.1371/journal.pcbi.1013082"
+  pmid: "40465541"
+  year: 2025
+  journal: "PLOS Computational Biology"
+  reference: "Larkin CI, Dunn MD, Shoemaker JE, Klimstra WB, Faeder JR. A detailed kinetic model of Eastern equine encephalitis virus replication in a susceptible host cell. PLOS Computational Biology 21(6), e1013082 (2025)."
+date:
+  created: "2026-12-30"
+  modified: "2026-12-30"
+  published: "2025-06-04"
+tags: ["virology", "eeev", "alphavirus", "viral-replication", "rna-virus", "host-pathogen", "ode", "2025", "larkin", "faeder"]
+category: "biology"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: true
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://github.com/LarkinIt/EEEV-Replication-Model"
+  source_path: "models/model.bngl"
+  license: "MIT"
+playground:
+  visible: true
+  gallery_categories: ["published-models"]
+  featured: false
+  difficulty: "intermediate"

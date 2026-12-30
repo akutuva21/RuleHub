@@ -1,0 +1,43 @@
+id: Kochanczyk2017
+name: "Kochańczyk et al. 2017: MAPK Relaxation Oscillations"
+description: "Rule-based model of EGF-induced RAS/RAF/MEK/ERK MAPK signaling showing how coupled positive and negative feedback loops generate relaxation oscillations across EGFR, SOS, RAS, RAF, MEK, and ERK."
+authors:
+  - name: "Marek Kochańczyk"
+  - name: "Paweł Kocieniewski"
+  - name: "Emilia Kozłowska"
+  - name: "Joanna Jaruszewicz-Błońska"
+  - name: "Breanne Sparta"
+  - name: "Michael Pargett"
+  - name: "John G. Albeck"
+  - name: "William S. Hlavacek"
+  - name: "Tomasz Lipniacki"
+citation:
+  doi: "10.1038/srep38244"
+  pmid: "28045041"
+  year: 2017
+  journal: "Scientific Reports"
+  reference: "Kochańczyk M, Kocieniewski P, Kozłowska E, Jaruszewicz-Błońska J, Sparta B, Pargett M, Albeck JG, Hlavacek WS, Lipniacki T. Relaxation oscillations and hierarchy of feedbacks in MAPK signaling. Scientific Reports 7, 38244 (2017)."
+date:
+  created: "2026-12-30"
+  modified: "2026-12-30"
+  published: "2017-01-03"
+tags: ["mapk", "erk", "egfr", "ras", "raf", "mek", "sos", "oscillations", "feedback", "signaling", "2017", "kochanczyk", "lipniacki", "hlavacek"]
+category: "signaling"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["ode"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: false
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://doi.org/10.1038/srep38244"
+  source_path: "Supplementary Data S1 (41598_2017_BFsrep38244_MOESM67_ESM.zip: SuppDataS1_Code_BioNetGen/MAPK.bngl)"
+  license: "CC-BY-4.0"
+playground:
+  visible: true
+  gallery_categories: ["cancer", "published-models"]
+  featured: false
+  difficulty: "intermediate"
