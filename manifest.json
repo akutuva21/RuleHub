@@ -1458,6 +1458,65 @@
     "excluded": false
   },
   {
+    "id": "Chattaraj2023",
+    "name": "Chattaraj & Loew 2023: Multivalent Condensation Solubility Product",
+    "description": "Network-free stochastic rule-based models of multivalent biomolecular clustering (pentavalent poly_A and poly_B polymers at 30 uM and 60 uM) demonstrating that the maximum solubility product marks the phase-separation condensation threshold.",
+    "tags": [
+      "phase-separation",
+      "llps",
+      "condensation",
+      "multivalent",
+      "polymerization",
+      "solubility-product",
+      "nfsim",
+      "biophysics",
+      "2023",
+      "chattaraj",
+      "loew"
+    ],
+    "category": "biophysics",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": true,
+      "excluded": false,
+      "methods": [
+        "nf"
+      ]
+    },
+    "gallery": [
+      "physics",
+      "published-models"
+    ],
+    "path": "Published/Chattaraj2023/FTC_A5_B5_30uM.bngl",
+    "file": "FTC_A5_B5_30uM.bngl",
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1016/j.bpj.2023.03.036"
+    },
+    "collectionId": "Chattaraj2023",
+    "collection": {
+      "type": "sensitivity-analysis",
+      "count": 2,
+      "variant_key": "concentration",
+      "variants": [
+        {
+          "id": "FTC_A5_B5_30uM",
+          "file": "FTC_A5_B5_30uM.bngl"
+        },
+        {
+          "id": "FTC_A5_B5_60uM",
+          "file": "FTC_A5_B5_60uM.bngl"
+        }
+      ]
+    },
+    "bng2_compatible": true,
+    "nfsim_compatible": true,
+    "excluded": false
+  },
+  {
     "id": "checkpoint-kinase-signaling",
     "name": "checkpoint kinase signaling",
     "description": "DNA Checkpoint: ATM/ATR mediated damage sensing.",
@@ -6027,6 +6086,53 @@
     "excluded": false
   },
   {
+    "id": "Kochanczyk2017",
+    "name": "Kochańczyk et al. 2017: MAPK Relaxation Oscillations",
+    "description": "Rule-based model of EGF-induced RAS/RAF/MEK/ERK MAPK signaling showing how coupled positive and negative feedback loops generate relaxation oscillations across EGFR, SOS, RAS, RAF, MEK, and ERK.",
+    "tags": [
+      "mapk",
+      "erk",
+      "egfr",
+      "ras",
+      "raf",
+      "mek",
+      "sos",
+      "oscillations",
+      "feedback",
+      "signaling",
+      "2017",
+      "kochanczyk",
+      "lipniacki",
+      "hlavacek"
+    ],
+    "category": "signaling",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [
+      "cancer",
+      "published-models"
+    ],
+    "path": "Published/Kochanczyk2017/Kochanczyk2017_MAPK.bngl",
+    "file": "Kochanczyk2017_MAPK.bngl",
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1038/srep38244"
+    },
+    "collectionId": null,
+    "bng2_compatible": true,
+    "nfsim_compatible": false,
+    "excluded": false
+  },
+  {
     "id": "Kocieniewski_published_2012",
     "name": "Kocieniewski et al. 2012: MAPK Signaling on Scaffolds",
     "description": "Actin dynamics",
@@ -6307,6 +6413,48 @@
     "file": "Lang_2024.bngl",
     "featured": false,
     "difficulty": "intermediate",
+    "collectionId": null,
+    "bng2_compatible": true,
+    "nfsim_compatible": false,
+    "excluded": false
+  },
+  {
+    "id": "Larkin2025",
+    "name": "Larkin et al. 2025: Eastern Equine Encephalitis Virus Replication",
+    "description": "Mechanistic kinetic model of Eastern equine encephalitis virus (EEEV) intracellular replication in a susceptible host cell, spanning viral attachment, entry, uncoating, translation, spherule RNA replication, assembly, and virion/VLP export.",
+    "tags": [
+      "virology",
+      "eeev",
+      "alphavirus",
+      "viral-replication",
+      "rna-virus",
+      "host-pathogen",
+      "ode",
+      "2025",
+      "larkin",
+      "faeder"
+    ],
+    "category": "biology",
+    "origin": "published",
+    "visible": true,
+    "compatibility": {
+      "bng2": true,
+      "nfsim": false,
+      "excluded": false,
+      "methods": [
+        "ode"
+      ]
+    },
+    "gallery": [
+      "published-models"
+    ],
+    "path": "Published/Larkin2025/Larkin2025_EEEV.bngl",
+    "file": "Larkin2025_EEEV.bngl",
+    "featured": false,
+    "difficulty": "intermediate",
+    "citation": {
+      "doi": "10.1371/journal.pcbi.1013082"
+    },
     "collectionId": null,
     "bng2_compatible": true,
     "nfsim_compatible": false,

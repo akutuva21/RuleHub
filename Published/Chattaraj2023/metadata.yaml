@@ -1,0 +1,41 @@
+id: Chattaraj2023
+name: "Chattaraj & Loew 2023: Multivalent Condensation Solubility Product"
+description: "Network-free stochastic rule-based models of multivalent biomolecular clustering (pentavalent poly_A and poly_B polymers at 30 uM and 60 uM) demonstrating that the maximum solubility product marks the phase-separation condensation threshold."
+authors:
+  - name: "Aniruddha Chattaraj"
+  - name: "Leslie M. Loew"
+citation:
+  doi: "10.1016/j.bpj.2023.03.036"
+  pmid: "36987392"
+  year: 2023
+  journal: "Biophysical Journal"
+  reference: "Chattaraj A, Loew LM. The maximum solubility product marks the threshold for condensation of multivalent biomolecules. Biophysical Journal 122(9), 1678-1690 (2023)."
+date:
+  created: "2026-12-30"
+  modified: "2026-12-30"
+  published: "2023-05-02"
+tags: ["phase-separation", "llps", "condensation", "multivalent", "polymerization", "solubility-product", "nfsim", "biophysics", "2023", "chattaraj", "loew"]
+category: "biophysics"
+compatibility:
+  bng2_compatible: true
+  simulation_methods: ["nf"]
+  uses_compartments: false
+  uses_energy: false
+  uses_functions: false
+  nfsim_compatible: true
+source:
+  origin: "published"
+  original_format: "bngl"
+  original_repository: "https://github.com/achattaraj/maximal_Solubility_product"
+  source_path: "NFsim/test_dataset"
+  license: "MIT"
+collection:
+  type: "sensitivity-analysis"
+  parent_model: "Chattaraj2023"
+  variant_key: "concentration"
+  count: 2
+playground:
+  visible: true
+  gallery_categories: ["physics", "published-models"]
+  featured: false
+  difficulty: "intermediate"
